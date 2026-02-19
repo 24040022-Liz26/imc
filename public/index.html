@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculadora de IMC | Premium</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700;800&display=swap" rel="stylesheet">
+</head>
+
+<body>
+    <!-- Fondos decorativos del estilo original -->
+    <div class="blobs">
+        <div class="blob circle1"></div>
+        <div class="blob circle2"></div>
+    </div>
+
+    <div class="container">
+        <header>
+            <h1>Calculadora de <span class="gradient-text">IMC</span></h1>
+            <p>Salud y bienestar en un clic</p>
+        </header>
+
+        <main class="card">
+            <div class="input-box">
+                <label>Peso (kg)</label>
+                <input type="number" id="weight" placeholder="Ej: 70">
+            </div>
+            <div class="input-box">
+                <label>Altura (cm)</label>
+                <input type="number" id="height" placeholder="Ej: 175">
+            </div>
+
+            <button id="calc-btn">Calcular Ahora</button>
+
+            <div id="result-area" class="hidden">
+                <div class="line"></div>
+                <p class="label">Tu resultado es:</p>
+                <h2 id="bmi-num">00.0</h2>
+                <p id="description">Normal</p>
+            </div>
+        </main>
+    </div>
+
+    <script src="main.js"></script>
+</body>
+
+</html>
